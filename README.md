@@ -59,9 +59,19 @@
       </p>
     </td>
     
-  <!-- EMPTY CELL FOR ROW 2 (Keeps the grid symmetrical until you add a 4th project) -->
+  <!-- Project 4 -->
   <td width="50%" align="center" valign="top">
-      <!-- Leave empty or add Project 4 here -->
+       <img src="https://github.com/Hakim-Abdurrashid/Hakim-Abdurrashid/releases/download/media/kri_racer.gif" alt="Project 2 Preview" width="100%" style="height: 400px; object-fit: cover; border-radius: 8px;" />
+      <img src="https://capsule-render.vercel.app/api?type=transparent&height=55&text=Hardware-Accelerated+Edge+AI+for+Competition+Autonomous+Racing&fontSize=26&fontColor=34495e&animation=twinkling&fontAlignY=50" alt="Hardware-Accelerated Edge AI for Competition Autonomous Racing" width="100%" style="margin: 8px 0 0 0;" />
+      <!-- Solid Button Badges -->
+      <p style="margin: 14px 0 10px 0;">
+        <a href="https://github.com/Hakim-Abdurrashid/kriaRacer" style="text-decoration: none; display: inline-block;"><img src="https://img.shields.io/badge/📂%20View%20Repository-22c55e?style=for-the-badge&logoColor=white" alt="View Repository" style="vertical-align: middle;" /></a>
+        &nbsp;&nbsp;
+        <a href="https://github.com/Hakim-Abdurrashid/Hakim-Abdurrashid/releases/download/media/media_soon.jpeg" style="text-decoration: none; display: inline-block;"><img src="https://img.shields.io/badge/🎬%20View%20Media-d4a373?style=for-the-badge&logoColor=white" alt="View Media" style="vertical-align: middle;" /></a>
+      </p>
+      <p style="color: #a3a3a3; font-size: 0.95rem; line-height: 1.4; margin: 0;">
+        F1Tenth autonomous racing vehicle powered by an AMD Kria SOM, featuring hardware-accelerated YOLO inference via Vitis AI (DPU/PL) and ROS 2 sensor fusion.
+      </p>
   </td>
   </tr>
 
