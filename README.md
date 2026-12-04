@@ -42,7 +42,7 @@
     </td>
   </tr>
 
-  <!-- ROW 2 (Starts your third project cleanly on a new line) -->
+  <!-- ROW 2 -->
   <tr>
     <!-- PROJECT CARD 3 -->
     <td width="50%" align="center" valign="top">
@@ -71,6 +71,24 @@
       </p>
       <p style="color: #a3a3a3; font-size: 0.95rem; line-height: 1.4; margin: 0;">
         F1Tenth autonomous racing vehicle powered by an AMD Kria SOM, featuring hardware-accelerated YOLO inference via Vitis AI (DPU/PL) and ROS 2 sensor fusion.
+      </p>
+  </td>
+  </tr>
+
+  <!-- ROW 3 -->
+  <tr>
+    <!-- PROJECT CARD 5 -->
+    <td width="50%" align="center" valign="top">
+        <img src="https://github.com/Hakim-Abdurrashid/Hakim-Abdurrashid/releases/download/media/tinyview.gif" alt="Project 5 Preview" width="100%" style="height: 400px; object-fit: cover; border-radius: 8px;" />
+        <img src="https://capsule-render.vercel.app/api?type=transparent&height=55&text=Tinyview&fontSize=36&fontColor=2e7d32&animation=twinkling&fontAlignY=50" alt="Project 5 Title" width="100%" style="margin: 8px 0 0 0;" />
+      <!-- Solid Button Badges -->
+      <p style="margin: 14px 0 10px 0;">
+        <a href="https://github.com/Hakim-Abdurrashid/tinyview" style="text-decoration: none; display: inline-block;"><img src="https://img.shields.io/badge/📂%20View%20Repository-22c55e?style=for-the-badge&logoColor=white" alt="View Repository" style="vertical-align: middle;" /></a>
+        &nbsp;&nbsp;
+        <a href="https://github.com/Hakim-Abdurrashid/Hakim-Abdurrashid/releases/download/media/media_soon.jpeg" style="text-decoration: none; display: inline-block;"><img src="https://img.shields.io/badge/🎬%20View%20Media-d4a373?style=for-the-badge&logoColor=white" alt="View Media" style="vertical-align: middle;" /></a>
+      </p>
+      <p style="color: #a3a3a3; font-size: 0.95rem; line-height: 1.4; margin: 0;">
+        Cross-platform instrumentation control and data acquisition (DAQ) software in C++ and Qt Quick that runs a tinySA Ultra spectrum analyzer over USB, plotting live power-vs-frequency sweeps and setting its frequency range and resolution bandwidth. An auto-save mode exports sweeps to CSV across stepped frequency ranges. It ships as builds for Windows, mac0S and Linux.
       </p>
   </td>
   </tr>
