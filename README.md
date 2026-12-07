@@ -72,7 +72,7 @@
         <a href="https://www.linkedin.com/posts/ucf-astro-robotics-lab_last-week-the-astro-robotics-lab-at-ucf-activity-7534783781468135424-SQFy?utm_source=li_share&amp;utm_content=feedcontent&amp;utm_medium=g_dt_web&amp;utm_campaign=copy" style="text-decoration: none; display: inline-block;"><img src="https://img.shields.io/badge/LinkedIn%20Post-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Post" style="vertical-align: middle;" /></a>
       </p>
       <p style="color: #a3a3a3; font-size: 0.95rem; line-height: 1.4; margin: 0;">
-        F1Tenth autonomous racing vehicle powered by an AMD Kria SOM, featuring hardware-accelerated YOLO inference via Vitis AI (DPU/PL) and ROS 2 sensor fusion.
+        UCF AI Racer 1st Place F1Tenth autonomous racing vehicle powered by an AMD Kria SOM, featuring hardware-accelerated YOLO inference via Vitis AI (DPU/PL) and ROS 2 sensor fusion.
       </p>
   </td>
   </tr>
